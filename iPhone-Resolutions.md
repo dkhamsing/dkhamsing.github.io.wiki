@@ -5,7 +5,15 @@ There are now four resolution for iPhone apps:
 - `750 x 1334` 4.7-inch (iPhone 6)
 - `1080 x 1920` 5.5-inch (iPhone 6 Plus)
 
-This means an iPhone app has to support variable width and height, so the design and implementation have to reflect that. Apple recommends using [Auto Layout](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/AutolayoutPG/Introduction/Introduction.html) and [Size Classes](https://developer.apple.com/library/ios/releasenotes/General/WhatsNewIniOS/Articles/iOS8.html) (assets also have to be provided for @3x resolution, see [Icon and Image Design](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/IconMatrix.html)).
+Existing apps are that do not have explicit support for the new resolutions are [scaled](http://www.zdnet.com/apple-to-developers-your-apps-will-scale-on-iphone-6-iphone-6-plus-screens-7000033490/).
+
+![](http://cdn-static.zdnet.com/i/r/story/70/00/033490/cnn-app-600x293.png)
+
+![](https://33.media.tumblr.com/3acf802907ecc98bc48527d3ebbdd955/tumblr_nc5smwBFJb1tggunzo1_250.png) . ![](https://38.media.tumblr.com/36faaba95d497aeeb2a5983be2a16953/tumblr_nc5smwBFJb1tggunzo2_250.png)
+
+Scaled vs. support
+
+To take advantage of the extra space, iPhones app should to support variable width and height, so the design and implementation have to reflect that. Apple recommends using [Auto Layout](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/AutolayoutPG/Introduction/Introduction.html) and [Size Classes](https://developer.apple.com/library/ios/releasenotes/General/WhatsNewIniOS/Articles/iOS8.html) (assets also have to be provided for @3x resolution, see [Icon and Image Design](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/IconMatrix.html)).
 
 ![](https://pbs.twimg.com/media/BxL7iIlCIAAIVnz.png:small)
 
