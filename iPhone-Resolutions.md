@@ -7,7 +7,7 @@ There are now four resolution for iPhone apps:
 
 Existing apps are that do not have explicit support for the new resolutions are [scaled](http://www.zdnet.com/apple-to-developers-your-apps-will-scale-on-iphone-6-iphone-6-plus-screens-7000033490/).
 
-![](http://cdn-static.zdnet.com/i/r/story/70/00/033490/cnn-app-600x293.png)
+![](https://40.media.tumblr.com/93492fc74f012a061344595eb7818694/tumblr_nlq4ieKBb11r863yoo1_1280.png)
 
 ![](https://33.media.tumblr.com/3acf802907ecc98bc48527d3ebbdd955/tumblr_nc5smwBFJb1tggunzo1_250.png) . ![](https://38.media.tumblr.com/36faaba95d497aeeb2a5983be2a16953/tumblr_nc5smwBFJb1tggunzo2_250.png)
 
